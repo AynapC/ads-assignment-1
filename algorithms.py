@@ -72,3 +72,4 @@ def has_schedule_conflict(slots: list[tuple[int, int]]) -> bool:
             return True
 
     return False
+##6 commit btw
